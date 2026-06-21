@@ -1,0 +1,21 @@
+# Agent registry exports
+from .data_agent import run as data_agent_run
+from .fundamental_agent import run as fundamental_agent_run
+from .competitor_discovery_agent import run as competitor_discovery_agent_run
+from .peer_comparison_agent import run as peer_comparison_agent_run
+from .alternative_opportunity_agent import run as alternative_opportunity_agent_run
+from .green_flag_agent import run as green_flag_agent_run
+from .red_flag_agent import run as red_flag_agent_run
+from .valuation_agent import run as valuation_agent_run
+from .earnings_call_agent import run as earnings_call_agent_run
+from .news_intelligence_agent import run as news_intelligence_agent_run
+from .market_intelligence_agent import run as market_intelligence_agent_run
+from .economic_intelligence_agent import run as economic_intelligence_agent_run
+from .investment_score_agent import run as investment_score_agent_run
+from .target_price_agent import run as target_price_agent_run
+from .event_detection_agent import run as event_detection_agent_run
+from .bull_thesis_agent import run as bull_thesis_agent_run
+from .bear_thesis_agent import run as bear_thesis_agent_run
+from .portfolio_advisor_agent import run as portfolio_advisor_agent_run
+from .watchlist_intelligence_agent import run as watchlist_intelligence_agent_run
+from .cio_agent import run as cio_agent_run
